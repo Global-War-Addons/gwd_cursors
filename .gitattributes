@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.xml text eol=crlf
+*.seq text eol=crlf
+*.dds binary
+*.png binary
+*.jpg binary
