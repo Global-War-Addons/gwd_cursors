@@ -2,5 +2,5 @@
 *.xml text eol=crlf
 *.seq text eol=crlf
 *.dds binary
-*.png binary
+*.webp binary
 *.jpg binary
